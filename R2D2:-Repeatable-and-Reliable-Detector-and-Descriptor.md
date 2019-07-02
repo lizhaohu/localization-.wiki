@@ -1,0 +1,1 @@
+2019 cvpr的文章，开源code，论文中说比D2-NET superpoint ELIF等都要好，主要工作是增加了一个repeatability map，也就是检测同一张图中的重复纹理，可以干掉一些重复纹理
