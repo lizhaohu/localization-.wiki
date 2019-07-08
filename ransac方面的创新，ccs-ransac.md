@@ -1,0 +1,1 @@
+- [[On-device Scalable Image-based Localization]]
