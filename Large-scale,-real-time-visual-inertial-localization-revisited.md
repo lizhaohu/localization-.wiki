@@ -1,0 +1,1 @@
+总结了目前为止所有的localization 问题，并且描述了部署在server端的整个架构
