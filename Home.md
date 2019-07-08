@@ -3,3 +3,4 @@ Welcome to the localization- wiki!
 - [[local feature方面的论文]]
 - [[与vio紧耦合]]
 - [[ransac方面的创新]]
+- [[一整套pipeline]]
