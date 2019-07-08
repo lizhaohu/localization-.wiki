@@ -1,0 +1,1 @@
+主要是multi camera与vio紧耦合，文中提出了pose先验（image retrieval  imu  gps等）
