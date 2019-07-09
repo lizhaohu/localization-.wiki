@@ -4,4 +4,5 @@ Welcome to the localization- wiki!
 - [[与vio紧耦合]]
 - [[ransac方面的创新]]
 - [[一整套pipeline]]
+- [[带先验的一些方法]]
 - [[一些思考]]
