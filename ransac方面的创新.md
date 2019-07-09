@@ -1,1 +1,2 @@
 - [[On-device Scalable Image-based Localization]]
+- [[Hybrid Scene Compression for Visual Localization]]
