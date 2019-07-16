@@ -6,3 +6,4 @@ Welcome to the localization- wiki!
 - [[一整套pipeline]]
 - [[带先验的一些方法]]
 - [[一些思考]]
+- [[地图压缩方面]]
