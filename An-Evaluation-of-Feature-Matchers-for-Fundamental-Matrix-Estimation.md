@@ -1,0 +1,1 @@
+主要贡献是组合了新的ransac，graph-cut+lmeds的方法，graph-cut可以认为是粗略的筛选inlier点（使用图割的方法构造能连函数然后求最小化），lmeds。都有code
