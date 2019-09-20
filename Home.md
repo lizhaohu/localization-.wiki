@@ -7,3 +7,4 @@ Welcome to the localization- wiki!
 - [[带先验的一些方法]]
 - [[一些思考]]
 - [[地图压缩方面]]
+- [[image retrieval]]
