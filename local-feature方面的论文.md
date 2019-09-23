@@ -1,2 +1,4 @@
 - [[D2-Net: A Trainable CNN for Joint Description and Detection of Local Features]]  
 - [[R2D2: Repeatable and Reliable Detector and Descriptor]]
+- [[Affine invariant feature extraction based on the shape of local support region]]
+- [[SuperPoint: Self-supervised interest point detection and description]]
