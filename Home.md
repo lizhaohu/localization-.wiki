@@ -9,3 +9,4 @@ Welcome to the localization- wiki!
 - [[地图压缩方面]]
 - [[image retrieval]]
 - [[带image retrieval的pipeline]]
+- [[mismatch removeal 方面的]]
