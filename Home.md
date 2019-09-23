@@ -8,3 +8,4 @@ Welcome to the localization- wiki!
 - [[一些思考]]
 - [[地图压缩方面]]
 - [[image retrieval]]
+- [[带image retrieval的pipeline]]
